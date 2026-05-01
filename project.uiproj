@@ -1,0 +1,6 @@
+{
+  "Name": "Resume Screening Automation Bot",
+  "ProjectType": "Process",
+  "Description": "1. Use email automation to check the mails which send their resumes for the job description.\r\n2. use input box to check for which position we need to recruit.\r\n3. Collect all the resumes and forward it to ats software(zoho recruits) to do it.\r\n4. Send the ats approved resumes to the email.",
+  "MainFile": "Main.xaml"
+}
